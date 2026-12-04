@@ -1,11 +1,11 @@
 {
   "producto": "pos-universal",
-  "version": "1.51.0",
-  "desde": "1.50.1",
+  "version": "1.52.0",
+  "desde": "1.0.0",
   "node": ">=24",
-  "archivo": "pos-universal-1.51.0.tgz",
-  "sha256": "e29ae8a8efa7c248caba3a6bca40e4c9f04f38258cb1ac211c2b8a0e8fb56603",
-  "tamano": 17180182,
+  "archivo": "pos-universal-1.52.0.tgz",
+  "sha256": "17e1d6973403e87b5c7eb3c401fd20114864d50f9830465630ec2d07ac8859d6",
+  "tamano": 17207628,
   "migraciones": [
     "0001_nucleo.sql",
     "0002_catalogo_inventario.sql",
@@ -52,9 +52,10 @@
     "0043_showroom_mercancia.sql",
     "0044_showroom_liquidaciones.sql",
     "0045_showroom_avisos.sql",
-    "0046_showroom_portal.sql"
+    "0046_showroom_portal.sql",
+    "0047_correccion_produccion.sql"
   ],
-  "notas": "Productos e inventario claros: costos sin cifras incompletas, simulador de precios, modificadores editables, catálogo con filtros y un botón para registrar movimientos.",
-  "creado": "2026-12-03T04:24:54.111Z",
+  "notas": "",
+  "creado": "2026-12-04T23:37:08.317Z",
   "llave": "versiones-v1"
 }
