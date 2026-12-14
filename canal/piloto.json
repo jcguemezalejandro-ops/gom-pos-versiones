@@ -1,7 +1,7 @@
 {
-  "version": "1.52.1",
-  "manifiesto": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.1.manifiesto.json",
-  "firma": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.1.manifiesto.sig",
-  "archivo": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.1.tgz",
-  "publicado": "2026-12-14T22:30:43.528Z"
+  "version": "1.52.2",
+  "manifiesto": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.2.manifiesto.json",
+  "firma": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.2.manifiesto.sig",
+  "archivo": "https://jcguemezalejandro-ops.github.io/gom-pos-versiones/paquetes/pos-universal-1.52.2.tgz",
+  "publicado": "2026-12-14T23:16:48.117Z"
 }

@@ -1,11 +1,11 @@
 {
   "producto": "pos-universal",
-  "version": "1.52.1",
+  "version": "1.52.2",
   "desde": "1.0.0",
   "node": ">=24",
-  "archivo": "pos-universal-1.52.1.tgz",
-  "sha256": "6ee4836dd88c12c493ff6bceb3967187ad660d2c6a699f6e0cb48f415c4f621c",
-  "tamano": 17207342,
+  "archivo": "pos-universal-1.52.2.tgz",
+  "sha256": "c1633f8fa566ca2237af9f9fb410f027ba4e94331640c74b047850c6ebacba2e",
+  "tamano": 17210331,
   "migraciones": [
     "0001_nucleo.sql",
     "0002_catalogo_inventario.sql",
@@ -56,6 +56,6 @@
     "0047_correccion_produccion.sql"
   ],
   "notas": "",
-  "creado": "2026-12-14T22:28:39.392Z",
+  "creado": "2026-12-14T23:16:36.077Z",
   "llave": "versiones-v1"
 }
